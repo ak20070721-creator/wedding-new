@@ -264,7 +264,7 @@ export const weddingConfig = {
 
   share: {
     whatsappText:
-      'You are cordially invited to the royal wedding celebrations of Anjali & Hitesh (#हितAnjali) on 17–18 January 2027 at Mist Paradise Resort, Karjat! View the invitation & RSVP here:',
+      'You are cordially invited to the royal wedding celebrations of Anjali & Hitesh (#हितAnjali) on 17–18 January 2027 at Mist Paradise Resort, Karjat! View the invitation here:',
   },
 
   audio: {

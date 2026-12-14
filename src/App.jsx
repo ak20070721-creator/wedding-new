@@ -11,7 +11,6 @@ import { StyleGuide } from './components/StyleGuide';
 import { Venue } from './components/Venue';
 import { Family } from './components/Family';
 import { PhotoGallery } from './components/PhotoGallery';
-import { Rsvp } from './components/Rsvp';
 import { Footer } from './components/Footer';
 import { Petals } from './components/Petals';
 import { BackToTop } from './components/BackToTop';
@@ -103,7 +102,6 @@ export default function App() {
           <Venue />
           <Family />
           <PhotoGallery />
-          <Rsvp />
         </main>
 
         <Footer />

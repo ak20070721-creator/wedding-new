@@ -12,7 +12,6 @@ const NAV_ITEMS = [
   { href: '#style-secret', label: 'Style' },
   { href: '#venue', label: 'Venue' },
   { href: '#family', label: 'Family' },
-  { href: '#rsvp', label: 'RSVP' },
 ];
 
 export function StickyNav({ isMusicPlaying, onToggleMusic }) {
@@ -114,10 +113,10 @@ export function StickyNav({ isMusicPlaying, onToggleMusic }) {
             className="!px-2.5 !py-2"
           />
           <a
-            href="#rsvp"
+            href="#schedule"
             className="rounded-full bg-burgundy px-3 py-1.5 font-sans text-xs font-medium text-parchment-50 shadow-sm transition hover:bg-burgundy-dark focus-royal"
           >
-            RSVP
+            Schedule
           </a>
           <button
             ref={openBtnRef}
