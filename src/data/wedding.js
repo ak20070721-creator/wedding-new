@@ -238,7 +238,7 @@ export const weddingConfig = {
   family: {
     invocations: [
       '|| श्री गणेशाय नमः ||',
-      '|| श्री चामुण्डायै माता नमः ||',
+      '|| चामुण्डायै नमः ||',
     ],
     formalIntro:
       'With the blessings of our beloved families, we cordially invite you to celebrate the wedding festivities of',
