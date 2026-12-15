@@ -1,5 +1,5 @@
 {
-  "name": "anjali-hitesh-royal-wedding",
+  "name": "hitesh-anjali-royal-wedding",
   "private": true,
   "version": "1.0.0",
   "type": "module",
@@ -9,7 +9,6 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@supabase/supabase-js": "^2.49.1",
     "framer-motion": "^12.4.7",
     "lucide-react": "^0.475.0",
     "react": "^19.0.0",

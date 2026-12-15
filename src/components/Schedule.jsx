@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { MessageCircle } from 'lucide-react';
 import { weddingConfig } from '../data/wedding';
 import { DayPanel } from './DayPanel';
 import { PalaceStepsDiyas } from './illustrations/PalaceSkyline';
@@ -42,8 +43,13 @@ export function Schedule() {
               startIso={weddingConfig.fullWeddingCalendar.startIso}
               endIso={weddingConfig.fullWeddingCalendar.endIso}
               location={weddingConfig.fullWeddingCalendar.location}
-              filename="anjali-hitesh-full-wedding.ics"
+              filename="hitesh-anjali-full-wedding.ics"
             />
+          </div>
+
+          <div className="mx-auto mt-5 inline-flex max-w-xl items-center gap-2 rounded-full border border-gold/55 bg-parchment-50/95 px-4 py-2 font-body text-xs italic text-burgundy shadow-sm sm:text-sm">
+            <MessageCircle className="h-4 w-4 shrink-0 text-emerald-royal" aria-hidden="true" />
+            <span>{weddingConfig.venue.whatsappNotice}</span>
           </div>
         </div>
 

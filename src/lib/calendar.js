@@ -46,7 +46,7 @@ export function downloadIcsFile({ filename, title, description, startIso, endIso
   const lines = [
     'BEGIN:VCALENDAR',
     'VERSION:2.0',
-    'PRODID:-//Anjali and Hitesh Wedding//Royal Invite//EN',
+    'PRODID:-//Hitesh and Anjali Wedding//Royal Invite//EN',
     'CALSCALE:GREGORIAN',
     'METHOD:PUBLISH',
     'X-WR-TIMEZONE:Asia/Kolkata',

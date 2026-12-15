@@ -8,7 +8,7 @@ export function AddToCalendar({
   startIso,
   endIso,
   location,
-  filename = 'anjali-hitesh-wedding',
+  filename = 'hitesh-anjali-wedding',
   label = 'Add to calendar',
   variant = 'compact',
 }) {

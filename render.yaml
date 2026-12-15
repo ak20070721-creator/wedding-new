@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: anjali-hitesh-wedding
+    name: hitesh-anjali-wedding
     runtime: static
     buildCommand: npm ci && npm run build
     staticPublishPath: dist
@@ -13,8 +13,3 @@ services:
       - type: rewrite
         source: /*
         destination: /index.html
-    envVars:
-      - key: VITE_SUPABASE_URL
-        sync: false
-      - key: VITE_SUPABASE_ANON_KEY
-        sync: false

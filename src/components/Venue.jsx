@@ -52,7 +52,7 @@ export function Venue() {
             <div className="flex flex-col gap-4">
               <div className="overflow-hidden rounded-2xl border border-gold/55 bg-ivory shadow-card">
                 <iframe
-                  title="Map showing Mist Paradise Resort, Karjat, Maharashtra"
+                  title="Map showing Mist Paradise, Karjat, Mumbai"
                   src={weddingConfig.venue.mapEmbedUrl}
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
@@ -60,7 +60,7 @@ export function Venue() {
                 />
                 <div className="flex items-center justify-between border-t border-gold/30 bg-parchment-50 px-4 py-2 text-xs">
                   <span className="font-sans text-ink-muted">
-                    Karjat, Maharashtra
+                    Karjat, Mumbai
                   </span>
                   <a
                     href={weddingConfig.venue.mapFallbackUrl}
@@ -94,7 +94,7 @@ export function Venue() {
                   startIso={weddingConfig.fullWeddingCalendar.startIso}
                   endIso={weddingConfig.fullWeddingCalendar.endIso}
                   location={weddingConfig.fullWeddingCalendar.location}
-                  filename="anjali-hitesh-save-the-date.ics"
+                  filename="hitesh-anjali-save-the-date.ics"
                 />
               </div>
             </div>

@@ -62,11 +62,11 @@ export function Family() {
               {/* Couple & Parents */}
               <div className="mt-5 space-y-1">
                 <h2 className="font-serif text-4xl font-bold tracking-wide text-burgundy sm:text-5xl">
-                  {weddingConfig.couple.bride.toUpperCase()}
+                  {weddingConfig.couple.groom.toUpperCase()}
                 </h2>
-                <p className="font-body text-sm italic text-ink-muted">Daughter of</p>
+                <p className="font-body text-sm italic text-ink-muted">Son of</p>
                 <p className="font-serif text-xl font-semibold text-ink">
-                  {weddingConfig.couple.brideParents}
+                  {weddingConfig.couple.groomParents}
                 </p>
               </div>
 
@@ -78,11 +78,11 @@ export function Family() {
 
               <div className="space-y-1">
                 <h3 className="font-serif text-4xl font-bold tracking-wide text-burgundy sm:text-5xl">
-                  {weddingConfig.couple.groom.toUpperCase()}
+                  {weddingConfig.couple.bride.toUpperCase()}
                 </h3>
-                <p className="font-body text-sm italic text-ink-muted">Son of</p>
+                <p className="font-body text-sm italic text-ink-muted">Daughter of</p>
                 <p className="font-serif text-xl font-semibold text-ink">
-                  {weddingConfig.couple.groomParents}
+                  {weddingConfig.couple.brideParents}
                 </p>
               </div>
 
@@ -99,7 +99,7 @@ export function Family() {
 
           {/* Right Column: Wedding Ceremony Formal Card + Best Compliments */}
           <div className="flex flex-col gap-6 lg:col-span-5">
-            {/* Mr. Ajay & Mrs. Anju Wedding Solicit Card */}
+            {/* Groom-Side Formal Wedding Solicit Card */}
             <motion.div
               initial={prefersReducedMotion ? false : { opacity: 0, y: 16 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -112,20 +112,20 @@ export function Family() {
                 Wedding Ceremony
               </p>
               <p className="mt-2 font-serif text-xl font-bold italic text-burgundy">
-                {weddingConfig.couple.brideParentsFormal}
+                {weddingConfig.couple.groomParentsFormal}
               </p>
               <p className="mt-1 max-w-xs font-body text-xs italic leading-relaxed text-ink-muted sm:text-sm">
                 {weddingConfig.family.formalWeddingSolicit}
               </p>
               <p className="mt-3 font-serif text-2xl font-bold text-burgundy">
-                {weddingConfig.couple.bride.toUpperCase()}{' '}
+                {weddingConfig.couple.groom.toUpperCase()}{' '}
                 <span className="font-body text-xs font-semibold uppercase tracking-[0.2em] text-gold-dark">
                   weds
                 </span>{' '}
-                {weddingConfig.couple.groom.toUpperCase()}
+                {weddingConfig.couple.bride.toUpperCase()}
               </p>
               <p className="mt-1 font-body text-xs italic text-ink-muted">
-                (Son of {weddingConfig.couple.groomParentsFormal})
+                (Daughter of {weddingConfig.couple.brideParentsFormal})
               </p>
 
               <div className="mt-4 w-full max-w-xs border-y border-gold/45 py-2.5">
@@ -147,26 +147,17 @@ export function Family() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.15 }}
               transition={{ duration: 0.5, delay: 0.14 }}
-              className="royal-border-frame flex-1 rounded-3xl bg-ivory px-6 py-7 text-center"
+              className="royal-border-frame flex flex-1 flex-col items-center justify-center rounded-3xl bg-ivory px-6 py-8 text-center"
             >
               <h3 className="font-serif text-xl font-bold uppercase tracking-[0.14em] text-burgundy">
                 {weddingConfig.family.complimentsHeading}
               </h3>
 
-              <ul className="mt-3 space-y-1 font-serif text-lg font-medium text-ink">
+              <LotusDivider className="mx-auto my-3 h-5 w-36" />
+
+              <ul className="space-y-1 font-script text-4xl text-burgundy sm:text-5xl">
                 {weddingConfig.family.complimentsList.map((person) => (
                   <li key={person}>{person}</li>
-                ))}
-              </ul>
-
-              <LotusDivider className="mx-auto my-4 h-5 w-36" />
-
-              <h4 className="font-sans text-[11px] font-semibold uppercase tracking-[0.22em] text-gold-dark">
-                {weddingConfig.family.honouringHeading}
-              </h4>
-              <ul className="mt-2 space-y-0.5 font-serif text-lg font-semibold text-burgundy">
-                {weddingConfig.family.honouringList.map((host) => (
-                  <li key={host}>{host}</li>
                 ))}
               </ul>
             </motion.div>

@@ -77,12 +77,12 @@ export function StickyNav({ isMusicPlaying, onToggleMusic }) {
         <a
           href="#top"
           className="inline-flex items-center gap-2.5 rounded-full pr-2 focus-royal"
-          aria-label="Anjali and Hitesh wedding home"
+          aria-label="Hitesh and Anjali wedding home"
         >
           <MonogramAH className="h-9 w-9 shrink-0" idSuffix="nav" />
           <div className="leading-tight">
             <span className="block font-script text-xl text-burgundy sm:text-2xl">
-              {weddingConfig.couple.bride} &amp; {weddingConfig.couple.groom}
+              {weddingConfig.couple.groom} &amp; {weddingConfig.couple.bride}
             </span>
             <span className="block font-sans text-[10px] font-medium uppercase tracking-[0.2em] text-gold-dark">
               {weddingConfig.meta.datesDisplay}
@@ -155,7 +155,7 @@ export function StickyNav({ isMusicPlaying, onToggleMusic }) {
               <div>
                 <div className="flex items-center justify-between border-b border-gold/30 pb-4">
                   <span className="font-script text-2xl text-burgundy">
-                    {weddingConfig.couple.bride} &amp; {weddingConfig.couple.groom}
+                    {weddingConfig.couple.groom} &amp; {weddingConfig.couple.bride}
                   </span>
                   <button
                     type="button"

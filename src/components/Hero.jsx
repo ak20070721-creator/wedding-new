@@ -111,8 +111,8 @@ export function Hero() {
 
             {/* Large Calligraphy Couple Names */}
             <h1 className="mt-6 font-script text-5xl leading-tight text-burgundy sm:text-7xl">
-              {weddingConfig.couple.bride} <span className="text-gold-dark">&amp;</span>{' '}
-              {weddingConfig.couple.groom}
+              {weddingConfig.couple.groom} <span className="text-gold-dark">&amp;</span>{' '}
+              {weddingConfig.couple.bride}
             </h1>
 
             <LotusDivider className="my-3 h-7 w-56 sm:w-72" />

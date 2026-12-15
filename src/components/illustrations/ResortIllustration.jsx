@@ -1,7 +1,7 @@
 import React from 'react';
 
 /**
- * Resort-inspired SVG illustration for Mist Paradise Resort, Karjat:
+ * Resort-inspired SVG illustration for Mist Paradise, Karjat, Mumbai:
  * misty Sahyadri hills, luxury palace-style pavilions, palms, glowing pool & hanging lanterns.
  */
 export function ResortIllustration({ className = 'w-full h-auto' }) {
@@ -10,7 +10,7 @@ export function ResortIllustration({ className = 'w-full h-auto' }) {
       viewBox="0 0 720 340"
       className={className}
       role="img"
-      aria-label="Illustrated view of Mist Paradise Resort nestled in the misty hills of Karjat"
+      aria-label="Illustrated view of Mist Paradise nestled in the misty hills of Karjat, Mumbai"
     >
       <defs>
         <linearGradient id="karjat-sky" x1="0%" y1="0%" x2="0%" y2="100%">

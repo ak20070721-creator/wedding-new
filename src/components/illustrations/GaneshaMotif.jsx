@@ -26,7 +26,7 @@ export function GaneshaEmblem({ className = 'w-14 h-16' }) {
         <path d="M32 22 C35 12 45 12 48 22" />
         <path d="M35 16 C38 8 42 8 45 16" />
         <circle cx="40" cy="8.5" r="2" fill="url(#ganesha-gold)" />
-        {/* Tilak */}
+        {/* Sacred forehead mark */}
         <path d="M38 25 V31 M42 25 V31 M37 31 Q40 34 43 31" strokeWidth="1.5" />
         {/* Forehead & ears */}
         <path d="M27 28 C18 25 14 35 18 45 C22 52 28 50 30 45" />

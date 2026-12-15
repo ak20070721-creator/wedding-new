@@ -67,10 +67,10 @@ export function Countdown() {
             Counting Down To Forever
           </p>
           <h2 className="mt-1.5 font-serif text-3xl font-semibold text-burgundy sm:text-4xl">
-            Tilak &amp; Royal Festivities Begin
+            Royal Wedding Festivities Begin
           </h2>
           <p className="mt-1 font-body text-sm text-ink-muted">
-            Sunday, 17 January 2027 • 10:30 AM IST
+            Sunday, 17 January 2027 • 10:00 AM IST
           </p>
 
           <LotusDivider className="mx-auto my-4 h-6 w-52" />

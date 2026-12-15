@@ -14,7 +14,7 @@ export function MonogramAH({
       viewBox="0 0 220 220"
       className={className}
       role="img"
-      aria-label="Anjali and Hitesh AH Monogram"
+      aria-label="Hitesh and Anjali AH Monogram"
     >
       <defs>
         <linearGradient id={gradId} x1="0%" y1="0%" x2="100%" y2="100%">

@@ -121,7 +121,7 @@ export function Opening({ isOpen, onOpen, onSkip, isMusicPlaying, onToggleMusic 
             </div>
 
             <h1 className="font-serif text-3xl font-semibold tracking-[0.14em] text-gold-pale sm:text-4xl">
-              {weddingConfig.couple.bride.toUpperCase()} &amp; {weddingConfig.couple.groom.toUpperCase()}
+              {weddingConfig.couple.groom.toUpperCase()} &amp; {weddingConfig.couple.bride.toUpperCase()}
             </h1>
 
             <p className="mt-2.5 max-w-md font-body text-sm italic text-parchment-100/90 sm:text-base">

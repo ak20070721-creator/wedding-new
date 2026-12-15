@@ -1,54 +1,36 @@
 import React from 'react';
 
 /**
- * 12 custom SVG illustrations inspired by the royal wedding poster icons.
- * Every icon uses cohesive antique gold, burgundy, emerald, and festive accents.
+ * Custom SVG illustrations for each ceremony in the groom-side royal wedding schedule.
+ * Uses cohesive antique gold, burgundy, emerald, marigold, rose pink, and sacred fire accents.
  */
 export function EventIcon({ name, className = 'w-14 h-14' }) {
   switch (name) {
-    case 'tilak':
+    case 'lagan':
       return (
         <svg viewBox="0 0 80 80" className={className} aria-hidden="true">
-          {/* Brass Puja Thali */}
-          <ellipse cx="40" cy="54" rx="30" ry="11" fill="#C9A24B" stroke="#8C681B" strokeWidth="1.6" />
-          <ellipse cx="40" cy="52" rx="24" ry="8" fill="#E8CD82" />
-          {/* Kumkum & Rice bowls */}
-          <circle cx="26" cy="50" r="6" fill="#981B38" stroke="#8C681B" strokeWidth="1.2" />
-          <circle cx="54" cy="50" r="6" fill="#F5E4B2" stroke="#8C681B" strokeWidth="1.2" />
-          {/* Marigolds on thali */}
-          <circle cx="33" cy="56" r="4" fill="#D9821E" />
-          <circle cx="47" cy="56" r="4" fill="#E89E2A" />
-          {/* Lit Diya */}
-          <path d="M33 46 Q40 53 47 46 Z" fill="#9A4E1A" stroke="#8C681B" strokeWidth="1" />
-          <path d="M40 31 C44 37 44 43 40 46 C36 43 36 37 40 31 Z" fill="#F6B93B" />
-          <circle cx="40" cy="40" r="2.2" fill="#FFFDF7" />
-        </svg>
-      );
-
-    case 'rings':
-      return (
-        <svg viewBox="0 0 80 80" className={className} aria-hidden="true">
-          {/* Intertwined Gold Wedding Bands */}
-          <circle cx="32" cy="44" r="16" fill="none" stroke="#8C681B" strokeWidth="5.5" />
-          <circle cx="32" cy="44" r="16" fill="none" stroke="#E8CD82" strokeWidth="3" />
-          <circle cx="48" cy="44" r="16" fill="none" stroke="#8C681B" strokeWidth="5.5" />
-          <circle cx="48" cy="44" r="16" fill="none" stroke="#E8CD82" strokeWidth="3" />
-          {/* Solitaire Diamond */}
-          <polygon points="32,20 38,26 32,31 26,26" fill="#FFFDF7" stroke="#8C681B" strokeWidth="1.3" />
-          <polygon points="48,21 53,26 48,30 43,26" fill="#FFFDF7" stroke="#8C681B" strokeWidth="1.3" />
-          {/* Sparkle */}
-          <path d="M40 12 L41.5 16.5 L46 18 L41.5 19.5 L40 24 L38.5 19.5 L34 18 L38.5 16.5 Z" fill="#C9A24B" />
+          {/* Sacred Lagan Patrika Wedding Scroll */}
+          <rect x="20" y="16" width="40" height="48" rx="4" fill="#FCF6E8" stroke="#C9A24B" strokeWidth="1.8" />
+          <rect x="16" y="13" width="48" height="7" rx="3.5" fill="#C9A24B" stroke="#8C681B" strokeWidth="1.2" />
+          <rect x="16" y="60" width="48" height="7" rx="3.5" fill="#C9A24B" stroke="#8C681B" strokeWidth="1.2" />
+          {/* Auspicious Swastik & lines */}
+          <path d="M36 29 H44 M40 25 V37 M36 29 V33 M44 33 V37 M36 37 H40 M40 25 H44" stroke="#981B38" strokeWidth="1.6" strokeLinecap="round" />
+          <line x1="27" y1="44" x2="53" y2="44" stroke="#8C681B" strokeWidth="1.4" strokeLinecap="round" />
+          <line x1="30" y1="50" x2="50" y2="50" stroke="#8C681B" strokeWidth="1.2" strokeLinecap="round" />
+          {/* Sacred Kumkum seal & marigold */}
+          <circle cx="56" cy="54" r="5" fill="#B8294A" stroke="#E8CD82" strokeWidth="1.2" />
+          <circle cx="24" cy="54" r="4.5" fill="#E39B1D" />
         </svg>
       );
 
     case 'haldi':
       return (
         <svg viewBox="0 0 80 80" className={className} aria-hidden="true">
-          {/* Marigold flower garland base */}
+          {/* Vibrant yellow marigold garland base */}
           <circle cx="20" cy="58" r="7" fill="#D9821E" />
           <circle cx="60" cy="58" r="7" fill="#E89E2A" />
           <circle cx="30" cy="63" r="6" fill="#F2B441" />
-          <circle cx="50" cy="63" r="6" fill="#D9821E" />
+          <circle cx="50" cy="63" r="6" fill="#F6C945" />
           {/* Turmeric Heap */}
           <path d="M22 40 Q40 16 58 40 Z" fill="#F2B441" stroke="#D9821E" strokeWidth="1.2" />
           {/* Brass Urli Bowl */}
@@ -60,45 +42,47 @@ export function EventIcon({ name, className = 'w-14 h-14' }) {
         </svg>
       );
 
-    case 'mehendi':
+    case 'thambhli':
       return (
         <svg viewBox="0 0 80 80" className={className} aria-hidden="true">
-          {/* Botanical leaves */}
-          <path d="M16 56 C18 40 28 32 38 34 C34 46 26 54 16 56 Z" fill="#1F5C40" />
-          <path d="M44 58 C54 50 64 52 66 62 C56 66 48 64 44 58 Z" fill="#14452F" />
-          {/* Decorated Henna Cone */}
-          <g transform="rotate(-35 42 40)">
-            <path d="M32 14 L52 14 L42 66 Z" fill="#7A1230" stroke="#C9A24B" strokeWidth="1.5" />
-            <ellipse cx="42" cy="14" rx="10" ry="3.5" fill="#C9A24B" />
-            <path d="M35 28 H49 M37 38 H47 M39 48 H45" stroke="#E8CD82" strokeWidth="1.5" />
-          </g>
-          {/* Delicate henna drop */}
-          <path d="M20 64 C22 60 26 60 26 64 C26 67 20 67 20 64 Z" fill="#14452F" />
+          {/* Traditional Decorated Thambhli Ceremonial Pillar & Toran */}
+          <rect x="34" y="22" width="12" height="44" rx="2" fill="#9A4E1A" stroke="#C9A24B" strokeWidth="1.5" />
+          <rect x="26" y="62" width="28" height="6" rx="2" fill="#7A1230" stroke="#C9A24B" strokeWidth="1.3" />
+          {/* Sacred red mauli & gold bands around pillar */}
+          <path d="M34 32 L46 37 M34 42 L46 47 M34 52 L46 57" stroke="#E8CD82" strokeWidth="2" strokeLinecap="round" />
+          {/* Mango leaf toran arch */}
+          <path d="M16 26 Q40 16 64 26" fill="none" stroke="#C9A24B" strokeWidth="1.8" />
+          <path d="M20 26 C18 33 23 36 25 27 Z" fill="#14452F" />
+          <path d="M55 27 C57 36 62 33 60 26 Z" fill="#1F5C40" />
+          {/* Sacred Kalash atop */}
+          <path d="M33 22 C33 16 47 16 47 22 Z" fill="#C9A24B" stroke="#8C681B" strokeWidth="1.2" />
+          <circle cx="40" cy="14" r="4.5" fill="#7B4B2A" />
+          {/* Marigold blooms */}
+          <circle cx="24" cy="64" r="4.5" fill="#E39B1D" />
+          <circle cx="56" cy="64" r="4.5" fill="#B8294A" />
         </svg>
       );
 
-    case 'kalash':
+    case 'pithi':
       return (
         <svg viewBox="0 0 80 80" className={className} aria-hidden="true">
-          {/* Mango leaves */}
-          <path d="M40 28 C26 16 18 22 26 32 Z" fill="#14452F" />
-          <path d="M40 28 C54 16 62 22 54 32 Z" fill="#1F5C40" />
-          <path d="M40 28 C32 12 48 12 40 28 Z" fill="#1F5C40" />
-          {/* Coconut */}
-          <circle cx="40" cy="25" r="8.5" fill="#7B4B2A" stroke="#532E16" strokeWidth="1.2" />
-          {/* Sacred Kalash Pot */}
-          <path
-            d="M27 32 H53 C51 37 58 43 58 51 C58 61 50 66 40 66 C30 66 22 61 22 51 C22 43 29 37 27 32 Z"
-            fill="#C9A24B"
-            stroke="#8C681B"
-            strokeWidth="1.6"
-          />
-          {/* Red Mauli ribbon & Swastik */}
-          <path d="M28 36 Q40 40 52 36" fill="none" stroke="#981B38" strokeWidth="2.4" />
-          <path d="M36 47 H44 M40 43 V55 M36 47 V51 M44 51 V55 M36 55 H40 M40 43 H44" stroke="#7A1230" strokeWidth="1.5" strokeLinecap="round" />
-          {/* Flowers at base */}
-          <circle cx="24" cy="64" r="5" fill="#B8294A" />
-          <circle cx="56" cy="64" r="5" fill="#D9821E" />
+          {/* Pink-themed Traditional Haldi (Pithi) Ceremonial Thali */}
+          <ellipse cx="40" cy="52" rx="28" ry="12" fill="#E8CD82" stroke="#8C681B" strokeWidth="1.6" />
+          <ellipse cx="40" cy="50" rx="22" ry="8.5" fill="#FFFDF7" stroke="#D24767" strokeWidth="1" />
+          {/* Pink Rose & Kumkum / Pithi Bowls */}
+          <circle cx="28" cy="48" r="6" fill="#F2B441" stroke="#8C681B" strokeWidth="1.2" />
+          <circle cx="52" cy="48" r="6" fill="#D24767" stroke="#8C681B" strokeWidth="1.2" />
+          {/* Lotus / Rose Blossom centerpiece */}
+          <g transform="translate(40 31)">
+            <path d="M0 -13 C5 -5 5 2 0 7 C-5 2 -5 -5 0 -13 Z" fill="#D24767" />
+            <path d="M2 -2 C10 -9 16 -4 14 3 C9 5 5 3 2 -2 Z" fill="#EC688E" />
+            <path d="M-2 -2 C-10 -9 -16 -4 -14 3 C-9 5 -5 3 -2 -2 Z" fill="#EC688E" />
+            <circle cx="0" cy="4" r="2.5" fill="#F6C945" />
+          </g>
+          {/* Floating pink petals */}
+          <circle cx="22" cy="59" r="3.5" fill="#EC688E" />
+          <circle cx="40" cy="61" r="4" fill="#D24767" />
+          <circle cx="58" cy="59" r="3.5" fill="#EC688E" />
         </svg>
       );
 
@@ -126,46 +110,10 @@ export function EventIcon({ name, className = 'w-14 h-14' }) {
         </svg>
       );
 
-    case 'pool':
-      return (
-        <svg viewBox="0 0 80 80" className={className} aria-hidden="true">
-          {/* Pool water */}
-          <rect x="10" y="42" width="60" height="26" rx="10" fill="#15616D" />
-          <path d="M16 54 Q28 49 40 54 Q52 59 64 54" fill="none" stroke="#8CE0EB" strokeWidth="1.6" opacity="0.7" />
-          {/* Striped beach umbrella */}
-          <line x1="54" y1="22" x2="54" y2="48" stroke="#8C681B" strokeWidth="2" />
-          <path d="M36 26 Q54 10 70 26 Z" fill="#B8294A" />
-          <path d="M44 26 Q54 12 62 26 Z" fill="#FCF6E8" />
-          {/* Pink flamingo float */}
-          <ellipse cx="32" cy="46" rx="14" ry="7" fill="#EC688E" stroke="#B8294A" strokeWidth="1.2" />
-          <path d="M22 44 C18 32 24 22 30 26 C32 28 30 31 28 31" fill="none" stroke="#EC688E" strokeWidth="4.2" strokeLinecap="round" />
-          <path d="M30 26 L34 28 L30 29 Z" fill="#2D161C" />
-          {/* Beach ball */}
-          <circle cx="58" cy="56" r="6" fill="#F2B441" stroke="#FFFDF7" strokeWidth="1.2" />
-        </svg>
-      );
-
-    case 'pooja':
-      return (
-        <svg viewBox="0 0 80 80" className={className} aria-hidden="true">
-          {/* Kalash */}
-          <path d="M35 28 C27 18 22 24 28 31 Z" fill="#14452F" />
-          <path d="M35 28 C43 18 48 24 42 31 Z" fill="#1F5C40" />
-          <circle cx="35" cy="25" r="6.5" fill="#7B4B2A" />
-          <path d="M25 31 H45 C44 36 49 41 49 48 C49 56 42 60 35 60 C28 60 21 56 21 48 C21 41 26 36 25 31 Z" fill="#C9A24B" stroke="#8C681B" strokeWidth="1.5" />
-          <path d="M32 45 H38 M35 42 V50 M32 45 V47.5 M38 47.5 V50 M32 50 H35 M35 42 H38" stroke="#7A1230" strokeWidth="1.3" />
-          {/* Tall Brass Diya */}
-          <rect x="55" y="48" width="4" height="12" fill="#8C681B" />
-          <ellipse cx="57" cy="60" rx="8" ry="3" fill="#C9A24B" />
-          <path d="M49 45 Q57 52 65 45 Z" fill="#C9A24B" stroke="#8C681B" strokeWidth="1" />
-          <path d="M57 32 C60 37 60 42 57 45 C54 42 54 37 57 32 Z" fill="#F6B93B" />
-        </svg>
-      );
-
     case 'rituals':
       return (
         <svg viewBox="0 0 80 80" className={className} aria-hidden="true">
-          {/* Joined ceremonial hands (Hast Milap) — zero faces */}
+          {/* Joined ceremonial hands — zero faces */}
           {/* Left sleeve & hand (Groom ivory & gold) */}
           <path d="M10 38 L28 34 L34 48 L12 52 Z" fill="#FCF6E8" stroke="#C9A24B" strokeWidth="1.5" />
           <path d="M28 36 C36 33 44 35 46 41 C47 46 40 50 32 48 Z" fill="#D9A882" stroke="#9A6845" strokeWidth="1.2" />
@@ -178,6 +126,28 @@ export function EventIcon({ name, className = 'w-14 h-14' }) {
           {/* Floral garland blessing above */}
           <path d="M26 24 Q40 32 54 24" fill="none" stroke="#D9821E" strokeWidth="2.4" strokeDasharray="3 2" />
           <circle cx="40" cy="24" r="3" fill="#B8294A" />
+        </svg>
+      );
+
+    case 'baraat':
+      return (
+        <svg viewBox="0 0 80 80" className={className} aria-hidden="true">
+          {/* Grand Royal Chhatri (Procession Umbrella) & Groom Safa / Kalgi Crest */}
+          <line x1="40" y1="18" x2="40" y2="66" stroke="#8C681B" strokeWidth="2.4" strokeLinecap="round" />
+          {/* Royal Chhatri canopy */}
+          <path d="M12 36 Q40 10 68 36 Z" fill="#7A1230" stroke="#E8CD82" strokeWidth="1.8" />
+          <path d="M24 36 Q40 16 56 36 Z" fill="#9E1F44" stroke="#E8CD82" strokeWidth="1.2" />
+          {/* Hanging golden tassels along chhatri rim */}
+          {[18, 28, 40, 52, 62].map((tx) => (
+            <line key={tx} x1={tx} y1="36" x2={tx} y2="43" stroke="#E8CD82" strokeWidth="1.6" strokeLinecap="round" />
+          ))}
+          {/* Finial spire */}
+          <circle cx="40" cy="14" r="3" fill="#E8CD82" stroke="#8C681B" strokeWidth="1" />
+          {/* Festive Baraat marigold & sparkle accents */}
+          <circle cx="22" cy="58" r="5.5" fill="#E39B1D" />
+          <circle cx="58" cy="58" r="5.5" fill="#E39B1D" />
+          <path d="M18 18 L19.5 21.5 L23 23 L19.5 24.5 L18 28 L16.5 24.5 L13 23 L16.5 21.5 Z" fill="#C9A24B" />
+          <path d="M62 18 L63.5 21.5 L67 23 L63.5 24.5 L62 28 L60.5 24.5 L57 23 L60.5 21.5 Z" fill="#C9A24B" />
         </svg>
       );
 
@@ -226,17 +196,20 @@ export function EventIcon({ name, className = 'w-14 h-14' }) {
     default:
       return (
         <svg viewBox="0 0 80 80" className={className} aria-hidden="true">
+          {/* Elegant Mandap Arch framing Sacred Fire Ritual (Phere / Hastmilaap) */}
+          <path d="M14 66 V28 Q40 8 66 28 V66" fill="none" stroke="#C9A24B" strokeWidth="2.5" />
+          <path d="M14 28 Q27 34 40 24 Q53 34 66 28" fill="none" stroke="#B8294A" strokeWidth="2" />
           {/* Sacred Fire Flames */}
-          <path d="M40 14 C52 28 52 42 40 46 C28 42 28 28 40 14 Z" fill="#D96B27" />
-          <path d="M40 22 C47 32 47 41 40 45 C33 41 33 32 40 22 Z" fill="#F6B93B" />
-          <path d="M40 31 C43 36 43 41 40 44 C37 41 37 36 40 31 Z" fill="#FFF7D6" />
+          <path d="M40 24 C50 35 50 47 40 50 C30 47 30 35 40 24 Z" fill="#D96B27" />
+          <path d="M40 31 C46 39 46 46 40 49 C34 46 34 39 40 31 Z" fill="#F6B93B" />
+          <path d="M40 38 C43 42 43 46 40 48 C37 46 37 42 40 38 Z" fill="#FFF7D6" />
           {/* Copper & Brick Havan Kund */}
-          <polygon points="18,45 62,45 54,60 26,60" fill="#9A4E1A" stroke="#C9A24B" strokeWidth="1.6" />
-          <rect x="14" y="60" width="52" height="6" rx="2" fill="#7A1230" stroke="#C9A24B" strokeWidth="1.2" />
+          <polygon points="22,49 58,49 52,61 28,61" fill="#9A4E1A" stroke="#C9A24B" strokeWidth="1.5" />
+          <rect x="18" y="61" width="44" height="5" rx="2" fill="#7A1230" stroke="#C9A24B" strokeWidth="1.2" />
           {/* Marigolds around base */}
-          <circle cx="20" cy="65" r="4" fill="#E89E2A" />
-          <circle cx="40" cy="66" r="4.5" fill="#B8294A" />
-          <circle cx="60" cy="65" r="4" fill="#E89E2A" />
+          <circle cx="22" cy="65" r="3.8" fill="#E89E2A" />
+          <circle cx="40" cy="66" r="4" fill="#B8294A" />
+          <circle cx="58" cy="65" r="3.8" fill="#E89E2A" />
         </svg>
       );
   }
