@@ -47,10 +47,11 @@ export function Family() {
               {/* Devanagari Sacred Invocations */}
               <div className="mt-2 space-y-1 font-devanagari text-sm font-medium text-burgundy sm:text-base">
                 <p lang="hi">{weddingConfig.family.invocations[0]}</p>
-                <p lang="hi" className="text-xs text-gold-dark sm:text-sm">
-                  {weddingConfig.family.invocations[1]} &nbsp;&nbsp;{' '}
-                  {weddingConfig.family.invocations[2]}
-                </p>
+                {weddingConfig.family.invocations.length > 1 && (
+                  <p lang="hi" className="text-xs text-gold-dark sm:text-sm">
+                    {weddingConfig.family.invocations.slice(1).join(' \u00A0\u00A0 ')}
+                  </p>
+                )}
               </div>
 
               <LotusDivider className="my-4 h-5 w-48" />

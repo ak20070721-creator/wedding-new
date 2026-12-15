@@ -23,6 +23,29 @@ export function EventIcon({ name, className = 'w-14 h-14' }) {
         </svg>
       );
 
+    case 'engagement':
+      return (
+        <svg viewBox="0 0 80 80" className={className} aria-hidden="true">
+          {/* Velvet royal ring pillow */}
+          <path
+            d="M16 52 Q40 42 64 52 L60 64 Q40 68 20 64 Z"
+            fill="#7A1230"
+            stroke="#C9A24B"
+            strokeWidth="1.5"
+          />
+          {/* Intertwined royal gold engagement rings */}
+          <circle cx="33" cy="40" r="13" fill="none" stroke="#C9A24B" strokeWidth="3.2" />
+          <circle cx="33" cy="40" r="13" fill="none" stroke="#F5E4B2" strokeWidth="1" />
+          <circle cx="47" cy="40" r="13" fill="none" stroke="#B58A2E" strokeWidth="3.2" />
+          <circle cx="47" cy="40" r="13" fill="none" stroke="#F5E4B2" strokeWidth="1" />
+          {/* Diamond solitaire atop right ring */}
+          <polygon points="47,20 52,25 47,30 42,25" fill="#FFFDF7" stroke="#8C681B" strokeWidth="1.2" />
+          {/* Sparkle accents */}
+          <path d="M22 18 L23.5 21.5 L27 23 L23.5 24.5 L22 28 L20.5 24.5 L17 23 L20.5 21.5 Z" fill="#C9A24B" />
+          <path d="M60 19 L61 21.5 L63.5 22.5 L61 23.5 L60 26 L59 23.5 L56.5 22.5 L59 21.5 Z" fill="#C9A24B" />
+        </svg>
+      );
+
     case 'haldi':
       return (
         <svg viewBox="0 0 80 80" className={className} aria-hidden="true">

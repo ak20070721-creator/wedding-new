@@ -80,7 +80,20 @@ export const weddingConfig = {
           styleInspiration: 'Ethnic elegance — timeless traditional charm.',
           swatch: { label: 'Royal Vermilion & Gold', color: '#B8294A' },
           startIso: '2027-01-17T10:00:00+05:30',
-          endIso: '2027-01-17T12:00:00+05:30',
+          endIso: '2027-01-17T11:00:00+05:30',
+        },
+        {
+          id: 'engagement',
+          time: '11:00 AM',
+          title: 'Engagement',
+          icon: 'engagement',
+          theme: 'traditional',
+          description:
+            'A joyful exchange of rings and blessings celebrating two families uniting in love and promise.',
+          styleInspiration: 'Graceful festive ethnic elegance.',
+          swatch: { label: 'Royal Gold & Rose', color: '#C9A24B' },
+          startIso: '2027-01-17T11:00:00+05:30',
+          endIso: '2027-01-17T13:00:00+05:30',
         },
         {
           id: 'haldi-carnival',
@@ -225,8 +238,7 @@ export const weddingConfig = {
   family: {
     invocations: [
       '|| श्री गणेशाय नमः ||',
-      '|| जय गुरुदेव ||',
-      '|| जय माँ तारा ||',
+      '|| श्री चामुण्डायै माता नमः ||',
     ],
     formalIntro:
       'With the blessings of our beloved families, we cordially invite you to celebrate the wedding festivities of',
