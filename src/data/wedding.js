@@ -245,6 +245,7 @@ export const weddingConfig = {
     complimentsList: [
       'Aryan & Dr. Ankita',
       'Vikas Anand',
+      'Shikha Anand',
       'Shaurya Sinha',
       'Shreya Sinha',
       'and our little Sankalp',
